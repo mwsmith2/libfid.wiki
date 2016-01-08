@@ -15,4 +15,8 @@ Roadmap v1.0.0
 - drop python wrapper as a separate project
 
 ### Changelog (from v0.6.1)
+- removed from utils
+    - ideal_fid - use FidFactory::IdealFid
+    - draw_graph(FID, filename, title) - use FID::SavePlot(filename, title)
+    - save_fid_file(filename) - use FID::SaveData(filename)
 
