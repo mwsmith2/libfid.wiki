@@ -12,6 +12,7 @@ Roadmap v1.0.0
 - FidFactory class
     - move sim params inside
     - multithreading
+- drop python wrapper as a separate project
 
 ### Changelog (from v0.6.1)
 
