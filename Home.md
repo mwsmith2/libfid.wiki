@@ -1,6 +1,7 @@
 Roadmap v1.0.0
 ===
 
+### Improvements
 - cruncher class
     - handles multiple FID datasets
     - multithreading
@@ -11,3 +12,6 @@ Roadmap v1.0.0
 - FidFactory class
     - move sim params inside
     - multithreading
+
+### Changelog (from v0.6.1)
+
